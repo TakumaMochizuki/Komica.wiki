@@ -11,8 +11,8 @@
 - 綜合2
 - 掛圖
 - 氣象
-- ~~新番捏他~~
-- ~~新番實況~~
+- ~~[新番捏他](http://2cat.or.tl/~tedc21thc/new/index.html)~~
+- ~~[新番實況](http://2cat.or.tl/~tedc21thc/live/index.html)~~
 - 三次實況
 - 模型
 - Figure/GK
